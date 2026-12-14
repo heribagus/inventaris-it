@@ -1,0 +1,11 @@
+{
+  "name": "@inventaris/shared",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "drizzle-orm": "latest",
+    "zod": "latest"
+  }
+}

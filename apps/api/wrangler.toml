@@ -1,0 +1,9 @@
+name = "inventaris-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "inventaris-db"
+database_id = "ISI_SETELAH_wrangler_d1_create"
+migrations_dir = "migrations"
