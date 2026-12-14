@@ -1,4 +1,4 @@
-# Sistem Informasi Inventory Gudang Alat IT
+# Sistem Informasi Inventory Alat IT
 Cloudflare Pages + Workers (Hono) + D1, Drizzle ORM, Zod, Tailwind CSS, SheetJS.
 
 ## Struktur
