@@ -5,5 +5,5 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "inventaris-db"
-database_id = "ISI_SETELAH_wrangler_d1_create"
+database_id = "a5e84c00-0cf0-4f92-aff8-901cc5294ce6"
 migrations_dir = "migrations"
