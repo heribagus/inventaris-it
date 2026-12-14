@@ -24,6 +24,19 @@ export const barangSchema = z.object({
   kondisi: kondisiEnum.default("baik"),
 });
 
+// khusus PUT: semua kolom opsional, stok tidak bisa diubah langsung
+export const barangUpdateSchema = z.object({
+  kode: z.string().trim().min(1).optional(),
+  nama: z.string().trim().min(1).optional(),
+  merek: z.string().trim().optional(),
+  serialNumber: z.string().trim().optional(),
+  kategoriId: z.number().int().positive().optional(),
+  lokasiId: z.number().int().positive().optional(),
+  satuan: z.string().trim().min(1).optional(),
+  stokMinimum: z.number().int().min(0).optional(),
+  kondisi: kondisiEnum.optional(),
+});
+
 export const transaksiSchema = z.object({
   barangId: z.number().int().positive(),
   jenis: jenisTransaksiEnum,

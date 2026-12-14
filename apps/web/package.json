@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./public/output.css --watch",
-    "build": "tailwindcss -i ./src/input.css -o ./public/output.css --minify"
+    "build": "tailwindcss -i ./src/input.css -o ./public/output.css --minify",
+    "serve": "python3 -m http.server 5173 --directory public"
   },
   "devDependencies": {
     "@tailwindcss/cli": "latest",

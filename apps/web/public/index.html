@@ -6,10 +6,27 @@
   <title>Inventory Gudang Alat IT</title>
   <link href="./output.css" rel="stylesheet" />
 </head>
-<body class="bg-gray-50 text-gray-900">
-  <main class="mx-auto max-w-4xl p-6">
-    <h1 class="text-2xl font-bold">Inventory Gudang Alat IT</h1>
-    <p class="mt-2 text-gray-600">PT. Cisadane Raya Chemicals</p>
-  </main>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+  <header class="bg-slate-900 text-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3">
+      <div>
+        <h1 class="font-semibold leading-tight">Inventory Gudang Alat IT</h1>
+        <p class="text-xs text-slate-400">PT. Cisadane Raya Chemicals</p>
+      </div>
+      <nav id="nav" class="flex flex-wrap gap-1 text-sm sm:ml-auto">
+        <a href="#dashboard" data-nav="dashboard" class="rounded-md px-3 py-1.5">Dashboard</a>
+        <a href="#barang" data-nav="barang" class="rounded-md px-3 py-1.5">Barang</a>
+        <a href="#transaksi" data-nav="transaksi" class="rounded-md px-3 py-1.5">Riwayat</a>
+        <a href="#master" data-nav="master" class="rounded-md px-3 py-1.5">Kategori &amp; Lokasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="view" class="mx-auto max-w-6xl p-4"></main>
+  <div id="modal"></div>
+  <div id="toast" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2"></div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
